@@ -44,6 +44,7 @@ Every new terminal needs the two `source` lines, or add them to `~/.bashrc`.
 ## Run it
 
 Use four terminals.
+Every new terminal needs the two `source` lines, or add them to `~/.bashrc`.
 
 **Terminal 1: start the simulation** (Gazebo, MoveIt, RViz, camera, gripper)
 
